@@ -1,4 +1,4 @@
-# Mod Menu Extension
+# Mod Manager
 
 ## Description
 This is Minecraft Fabric mod which extends the Mod Menu mod to add ability to enable/disable mods in the mod menu, and create multiple mod list profiles which can be loaded from the configuration screen.
@@ -11,3 +11,16 @@ This is Minecraft Fabric mod which extends the Mod Menu mod to add ability to en
 ## License
 
 This project is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+
+![Screenshot1](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot1.png?raw=true)
+![Screenshot2](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot2.png?raw=true)
+![Screenshot3](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot3.png?raw=true)
+![Screenshot4](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot4.png?raw=true)
+![Screenshot5](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot5.png?raw=true)
+![Screenshot6](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot6.png?raw=true)
+![Screenshot7](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot7.png?raw=true)
+![Screenshot8](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot8.png?raw=true)
+![Screenshot9](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot9.png?raw=true)
+![Screenshot10](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot10.png?raw=true)
+![Screenshot11](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot11.png?raw=true)
+![Screenshot12](https://github.com/h1ppyChick/modmanager/blob/trunk/src/main/resources/assets/modmanager/screenshot12.png?raw=true)
